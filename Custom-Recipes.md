@@ -3,7 +3,7 @@ As of v3.0.2, users can now add items or blocks that will get boiled by hot wate
 ### Getting Started
 To get started, find/create an folder named "hot_water" - this is where you would store your recipes. In there you can choose to create one/multiple text files that contains all of your custom recipes.
 
-###Formatting
+### Formatting
 A sample file can be found [[here|Sample-Recipe]].   
 Each recipes needs to be in a separate line, and each variable is separated by a comma.   
 Format is as follow:      
